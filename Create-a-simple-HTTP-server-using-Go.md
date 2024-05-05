@@ -1,16 +1,16 @@
--> Create project and write the code to get details 
+### # Create project and write the code to get the details 
 
 ![image](https://github.com/madhunisha03/7376211SE123-GoLang-1Credit/assets/168928563/cf35171d-3b52-443d-b4cb-2d08bd4babd3)
 
--> /name
+### # /name
 
 ![image](https://github.com/madhunisha03/7376211SE123-GoLang-1Credit/assets/168928563/1927d087-6311-4f7b-b6a8-de6630799dfa)
 
--> /color
+### # /color 
 
 ![image](https://github.com/madhunisha03/7376211SE123-GoLang-1Credit/assets/168928563/d696d4d8-dcf7-4f25-9639-304426687bbe)
 
--> /regnum
+ /regnum
 
 ![image](https://github.com/madhunisha03/7376211SE123-GoLang-1Credit/assets/168928563/d6313a5b-83ca-4d1c-a46d-358f72f699c3)
 
