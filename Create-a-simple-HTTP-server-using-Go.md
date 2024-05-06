@@ -1,4 +1,10 @@
-### # Create a project and write the code. 
+### # Create a project and run the Go program 
+1. Open vs code
+2. Install Go extensions
+3. terminal - go mod init helloworld(file_name)
+4. create file_name.go
+5. enter code 
+6. terminal - go run file_name.go
 ![image](https://github.com/madhunisha03/7376211SE123-GoLang-1Credit/assets/168928563/cf35171d-3b52-443d-b4cb-2d08bd4babd3)
 
 ### -> output displayed in localhost
